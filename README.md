@@ -92,6 +92,84 @@ HELLO WORLD,THIS IS MY PROFILE
 
 ###
 
-<p data-importer="text" align="left">Hello World!!</p>
+<p data-importer="text" align="left">Hello World!!</p># Hi there 👋, I'm Your Name
+
+## 🐍 Python Developer
+
+I'm passionate about building applications, automating tasks, and solving real-world problems with Python.
+
+### 🚀 About Me
+
+* 🌱 Currently learning **Advanced Python, Django, FastAPI, and AI**
+* 💻 Love working on **Open Source Projects**
+* 🔭 Building Python applications and automation tools
+* 📚 Always learning new technologies
+* ⚡ Fun fact: I enjoy turning ideas into code.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+* Python 🐍
+* JavaScript
+* HTML5
+* CSS3
+* SQL
+
+### Frameworks & Libraries
+
+* Django
+* Flask
+* FastAPI
+* Pandas
+* NumPy
+* Requests
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+* Linux
+* Docker
+
+---
+
+## 📈 GitHub Stats
+
+> Replace `YOUR_USERNAME` with your GitHub username.
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight)
+
+---
+
+## 🌟 Featured Projects
+
+* 🚀 Python Automation Scripts
+* 🤖 AI & Machine Learning Projects
+* 🌐 Django Web Applications
+* 📊 Data Analysis with Pandas
+* 🔥 API Development with FastAPI
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/YOUR_USERNAME
+* LinkedIn: https://linkedin.com/in/YOUR_USERNAME
+* Email: [your.email@example.com](mailto:your.email@example.com)
+
+---
+
+### 💡 Favorite Quote
+
+> "Code. Learn. Build. Repeat."
+
 
 ###
