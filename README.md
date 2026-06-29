@@ -16,7 +16,7 @@ HELLO WORLD,THIS IS MY PROFILE
 
 ###
 
-<h2 data-importer="text" align="left">I code with python</h2>
+<h2 data-importer="text" align="left">I am coding with python</h2>
 
 ###
 
@@ -36,63 +36,7 @@ HELLO WORLD,THIS IS MY PROFILE
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-</div>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p>
-
-###
-
-<p data-importer="text" align="left">Hello World!!</p># Hi there 👋, I'm Your Name
+</di
 
 ## 🐍 Python Developer
 
@@ -160,10 +104,10 @@ I'm passionate about building applications, automating tasks, and solving real-w
 ---
 
 ## 📫 Connect With Me
-
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: https://linkedin.com/in/YOUR_USERNAME
-* Email: [your.email@example.com](mailto:your.email@example.com)
+* whatsapp:03104981116
+* GitHub: https://github.com/SH3RRY.PK
+* LinkedIn: https://linkedin.com/in/SH3RRY.PK
+* Email: [your.email@example.com](shaheerabbasi675@gmail.com)
 
 ---
 
